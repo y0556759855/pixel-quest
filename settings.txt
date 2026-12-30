@@ -1,1 +1,3 @@
-difficulty=normal
+
+difficulty=balanced
+
